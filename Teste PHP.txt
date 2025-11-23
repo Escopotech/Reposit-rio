@@ -1,0 +1,4 @@
+<?php
+$teste = 'canal ti2'
+$teste = 'canal ti3'
+?>
